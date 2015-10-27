@@ -12,9 +12,11 @@ List the task we need to do bi-weekly.
 - [ToDo list for Oct 7th](do-oct-7)
 
 
-
-
 ## Recent Bi-weekly Meeting Notes
 biweekly meeting note.
 
 - [Biweekly Meeting Oct 14th](oct-14)
+
+## Team Member's available meeting time
+
+- [Team Member's Schedule]()
