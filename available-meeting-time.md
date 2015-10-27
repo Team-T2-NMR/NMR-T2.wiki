@@ -1,6 +1,6 @@
 #Team Members available meeting time
 
-| **Name**        |** Mon**   |**Tues**  | **Wed** | **Thus** |**Fri** |
+| **Name**        | **Mon**   |**Tues**  | **Wed** | **Thus** |**Fri** |
 | ------------- |:-------------:| ---------------|-------------|-------------|-------------|
 |Yu|	5 pm - night	|3 pm - night	|1 pm - night	|3 pm - night	|5 pm - night|
 |Timothy	|3:30pm-6pm	|2pm-night	|3:30pm-6pm	|2pm-night	|10-6pm|
