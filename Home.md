@@ -17,7 +17,7 @@ List the task we need to do bi-weekly.
 biweekly meeting note.
 
 - [Biweekly Meeting Oct 14th](oct-14)
-- [Biweekly Meeting Oct 27th](oct-14)---need to be completed
+- [Biweekly Meeting Oct 27th](oct-27)---need to be completed
 
 ## Team Member's available meeting time
 
