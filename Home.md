@@ -19,4 +19,4 @@ biweekly meeting note.
 
 ## Team Member's available meeting time
 
-- [Team Member's Schedule]()
+- [Team Member's Schedule](available-meeting-time)
