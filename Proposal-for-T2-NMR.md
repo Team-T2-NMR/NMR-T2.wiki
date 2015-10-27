@@ -32,11 +32,7 @@ What exactly do you plan to do? (See http://tinyurl.com/Comput651-Proposal)
 | **Planning list**         | **detial**     | 
 | ------------- |:-------------:| 
 |Papers you plan to read/critique|See part 7|
-|If Empirical study:
-  1. Code you plan to write (or download)
-  2. Experiments you plan to perform|
-We will download the nmrshiftdb2 database and its associated software.
-We will compare the accuracy of our generative model to the nmrshiftdb2 predictor and possibly also the conventional method, which is based on a general set of rules and human judgement.|
+|If Empirical study:1. Code you plan to write (or download)2. Experiments you plan to perform|We will download the nmrshiftdb2 database and its associated software.We will compare the accuracy of our generative model to the nmrshiftdb2 predictor and possibly also the conventional method, which is based on a general set of rules and human judgement.|
 
 If theoretical analysis
   1.Theorems you plan to explore
