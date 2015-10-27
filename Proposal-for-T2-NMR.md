@@ -5,7 +5,7 @@
 
 ##List team members - one per line, in format: [full name], [major] 
 
-        Timothy Goodman - Finance/n
+        Timothy Goodman - Finance
         Tyler Lazar - Computing Science
         Logan Lin - Computing Science
         Minhui Zhao - Computing Science
@@ -13,11 +13,11 @@
 
 ## Given EMAIL for each team member, one per line
 
-Timothy Goodman - tgoodman@ualberta.ca
-Tyler Lazar - tlazar@ualberta.ca
-Logan Lin - lglin@ualberta.ca
-Minhui Zhao - minhui1@ualberta.ca
-Yu Zuo - zuo2@ualberta.ca
+        Timothy Goodman - tgoodman@ualberta.ca
+        Tyler Lazar - tlazar@ualberta.ca
+        Logan Lin - lglin@ualberta.ca
+        Minhui Zhao - minhui1@ualberta.ca
+        Yu Zuo - zuo2@ualberta.ca
 
 ##Possible co-coach, who can provide domain knowledge
 
