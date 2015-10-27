@@ -5,7 +5,7 @@
 
 ##List team members - one per line, in format: [full name], [major] 
 
-        Timothy Goodman - Finance
+        Timothy Goodman - Finance/n
         Tyler Lazar - Computing Science
         Logan Lin - Computing Science
         Minhui Zhao - Computing Science
