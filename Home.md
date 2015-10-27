@@ -9,5 +9,5 @@ Welcome to the Team-T2-NMR wiki! Use the Table of Contents to the right side of 
 
 
 
-## Recent Meeting Notes
+## Recent Bi-weekly Meeting Notes
 Quick links for the most recent meetings.
