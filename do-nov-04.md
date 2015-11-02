@@ -1,47 +1,51 @@
-Create powerpoint, address these points
+## Note
 
-Should we calculate Area under curve or peak to evaluate our error?
+I combined Tim's notes from the Oct 27 meeting with mine and moved them [here](https://github.com/Team-T2-NMR/NMR-T2/wiki/oct-27).
 
-Draw comparison  to Nmrdb (chloroform solvent)
-Look up:
-Perch NMR
-Acd NMR
-Take their predictions for comparison
+# Introduction
 
-Does Frequency matter?
-Make reasonable bounds, e.g. no molecules over 5 carbons. Don’t evaluate beyond our bounds
+This is basically done (see the Project Proposal). We can expand on Tue (Nov 3) if need be.
 
-Hmdb
+# Literature Survey
 
-Biomegresbank is best for data
+Here's a list of papers that could be relevant in some way. I've grouped them into three categories based on the three "definitions of similarity" in the [Lay-of-the-Land Presentation description](https://docs.google.com/document/d/1RxBiN77O0miIv3xaV970nScd2ctG5112czdwJE7cefc/pub), plus a category for survey papers which we can use to look for more papers. I also made a section (Paper Assignment) where we can each volunteer to read a certain subset of the papers.
 
-Carbon
-What is everyone else doing? Draw relevancy to our project
+Feel free to add and remove from the list as needed. If somebody decides a paper isn't useful for us, it might be better to leave it on the list and ~~cross it out~~ rather than deleting it, just to avoid confusion with the numbering and whatnot.
 
+## Paper Assignment
 
-No “shopping list“ of what everyone else does.
-Say things like Irrelevant because… or relevant because
+### Tyler
 
-What seems plausible? What is reasonable for us to predict
+1.1, 2.1, 3.1
 
-Maybe certain shifts together?
+## Papers
 
-Compare a pattern to other natural phenomena, eg. Harmonic series in music.
+### 1. Same task, similar technique(s)
 
-If you thought it was related say why it wasn’t .
+1.1. http://pubs.acs.org/doi/abs/10.1021/ac010737m
 
-Shape or pattern recognition?
+1.2. http://pubs.acs.org/doi/abs/10.1021/ci034228s
 
-Aromatic part of a ring if just looking at individual atoms
-Ring current shifts affect chemical shift, it creates a magnetic field
+### 2. Same task, different technique(s)
 
-Homoannularity affects character
+2.1. http://www.sciencedirect.com/science/article/pii/0003267094801169
 
+2.2. http://www.sciencedirect.com/science/article/pii/S0924203199000144
 
-Words letters give it away
+2.3. http://www.sciencedirect.com/science/article/pii/S003194220400408X
 
+2.4. http://link.springer.com/article/10.1007%2Fs002160050531
 
-Pick an algorithm, explain: Heres why this algo is good
+2.5. http://pubs.acs.org/doi/abs/10.1021/ci050469j
 
+### 3. Different task, similar technique(s)
 
-Find what is currently being done and say something like: I like features of this person because…
+3.1. http://link.springer.com/article/10.1023%2FA%3A1023060720156
+
+3.2. http://link.springer.com/chapter/10.1007/978-1-4615-6059-3_12
+
+### 4. Survey papers (most of the above papers were found)
+
+4.1. http://www.biomedcentral.com/1471-2105/9/400/
+
+4.2. http://pubs.acs.org/doi/abs/10.1021/ci700256n
