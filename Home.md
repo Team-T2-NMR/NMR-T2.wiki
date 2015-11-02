@@ -6,18 +6,18 @@ proposal of our project.
 
 - [Proposal For T2-NMR](Proposal-for-T2-NMR)
 
-## To Do List
-List the task we need to do bi-weekly.
+## To-Do
 
-- [ToDo list for Oct 7th](do-oct-7)
-- [ToDo list for Oct 27th](do-oct-27)-----need to be completed
+- [To-do for Oct 7th](do-oct-7)
+- [To-do for Oct 27th](do-oct-27)----need to be completed
+- [To-do for Nov 4th (LotL)](do-nov-04)
 
 
 ## Recent Bi-weekly Meeting Notes
 biweekly meeting note.
 
 - [Biweekly Meeting Oct 14th](oct-14)
-- [Biweekly Meeting Oct 27th](oct-27)---need to be completed
+- [Biweekly Meeting Oct 27th](oct-27)----need to be completed
 
 ## Team Member's available meeting time
 
