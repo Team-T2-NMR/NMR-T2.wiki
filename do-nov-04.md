@@ -26,6 +26,10 @@ Feel free to add and remove from the list as needed. If somebody decides a paper
 
 1.2, 4.2
 
+## Minhui
+
+3.1, 3.2
+
 ## Papers
 
 ### 1. Same task, similar technique(s)
