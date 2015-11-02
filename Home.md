@@ -16,8 +16,8 @@ proposal of our project.
 ## Recent Bi-weekly Meeting Notes
 biweekly meeting note.
 
-- [Biweekly Meeting Oct 14th](oct-14)
-- [Biweekly Meeting Oct 27th](oct-27)----need to be completed
+- [Biweekly Meeting Oct 14th](Oct 14 Meeting Notes)
+- [Biweekly Meeting Oct 27th](Oct 27 Meeting Notes)
 
 ## Team Member's available meeting time
 
