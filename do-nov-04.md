@@ -22,6 +22,10 @@ Feel free to add and remove from the list as needed. If somebody decides a paper
 
 2.2, 2.3
 
+## Logan
+
+1.2
+
 ## Papers
 
 ### 1. Same task, similar technique(s)
