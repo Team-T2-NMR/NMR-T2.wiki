@@ -24,7 +24,7 @@ Feel free to add and remove from the list as needed. If somebody decides a paper
 
 ## Logan
 
-1.2
+1.2, 4.2
 
 ## Papers
 
