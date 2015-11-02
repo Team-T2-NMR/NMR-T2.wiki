@@ -16,7 +16,7 @@ Feel free to add and remove from the list as needed. If somebody decides a paper
 
 ### Tyler
 
-2.1, 2.4, 2.5
+2.1, 2.4, maybe 2.5 (might be less relevant)
 
 ## Tim
 
