@@ -9,7 +9,6 @@ proposal of our project.
 ## To-Do
 
 - [To-do for Oct 7th](do-oct-7)
-- [To-do for Oct 27th](do-oct-27)----need to be completed
 - [To-do for Nov 4th (LotL)](do-nov-04)
 
 
