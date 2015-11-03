@@ -10,6 +10,7 @@ proposal of our project.
 
 - [To-do for Oct 7th](do-oct-7)
 - [To-do for Nov 4th (LotL)](do-nov-04)
+    - [Research](LotL Research)
 
 
 ## Recent Bi-weekly Meeting Notes
