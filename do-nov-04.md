@@ -30,6 +30,10 @@ Feel free to add and remove from the list as needed. If somebody decides a paper
 
 3.1, 3.2
 
+## Yu Zuo
+
+1.1, 4.1
+
 ## Papers
 
 ### 1. Same task, similar technique(s)
