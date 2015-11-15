@@ -1,5 +1,3 @@
-# Metting Notes for Oct 14th
-
 ## Data Sources
 
 - Look up these databases:
