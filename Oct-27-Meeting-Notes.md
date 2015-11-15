@@ -1,18 +1,3 @@
-## For the LotL Presentation
-
-- We're not really talking about what we plan to do
-
-- What is everyone else doing? Draw relevancy to our project
-
-- No “shopping list“ of what everyone else does.
-
-- Say things like Irrelevant because… or relevant because
-
-- If you thought it was related say why it wasn’t
-
-- Find what is currently being done and say something like: I like features of this person because…
-
-
 ## General Project To-Do
 
 - Define the types of input we can handle (e.g. whether there can be sulfur~~, the frequency (i.e. 500 MHz, 600 MHz, etc.)~~)
@@ -64,3 +49,18 @@
     - NMRDB (chloroform solvent)
 
 - Biomagresbank is better than HMDB if there's overlap
+
+
+## For the LotL Presentation (DONE)
+
+- We're not really talking about what we plan to do
+
+- What is everyone else doing? Draw relevancy to our project
+
+- No “shopping list“ of what everyone else does.
+
+- Say things like Irrelevant because… or relevant because
+
+- If you thought it was related say why it wasn’t
+
+- Find what is currently being done and say something like: I like features of this person because…
